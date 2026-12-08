@@ -9,7 +9,7 @@ const PUBLISHED    = "2026-01-22";
 const MODIFIED     = "2026-01-22";
 
 export const metadata: Metadata = {
-  title: "API Security Testing Guide for SaaS Startups | UZYNTRA Security",
+  title: "API Security Testing Guide for SaaS Startups",
   description:
     "A practical guide to API security testing for SaaS teams — covering BOLA, authentication testing, OWASP API Top 10, and how to build a repeatable security process without a dedicated security team.",
   keywords: [

@@ -26,7 +26,7 @@ import {
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Company Overview | UZYNTRA Security",
+  title: "Company Overview",
   description:
     "UZYNTRA Security company overview covering enterprise cybersecurity services, secure engineering, blockchain systems, the UZYNTRA API Firewall platform, and professional training programs.",
   alternates: { canonical: `${siteConfig.url}/company-overview` },

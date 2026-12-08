@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { websiteMetadata } from "@/lib/website-metadata";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `Privacy Policy for ${siteConfig.name}. Learn how we handle your data.`,
-  alternates: { canonical: "/privacy-policy" },
+  ...websiteMetadata("/privacy-policy"),
 };
 
 const sections = [

@@ -7,7 +7,7 @@ import { blogPosts, publishedPosts } from "@/data/blog";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Security Research & Insights | UZYNTRA Security",
+  title: "Security Research & Insights",
   description:
     "Technical security research, API vulnerability breakdowns, penetration testing insights, and engineering articles from the UZYNTRA Security team.",
   alternates: { canonical: `${siteConfig.url}/blog` },
@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description:
       "Technical security research and engineering insights from UZYNTRA Security — covering API security, penetration testing, blockchain, and secure engineering.",
     url: `${siteConfig.url}/blog`,
+    images: [siteConfig.ogImage],
   },
 };
 

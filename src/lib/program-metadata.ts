@@ -6,9 +6,10 @@ import type { ExclusiveProgram } from "@/data/exclusive-course-catalog";
 export function createProgramMetadata(program: ExclusiveProgram): Metadata {
   const title =
     program.kind === "course"
-      ? `${program.title} Course | ${program.code} | UZYNTRA Security`
-      : `${program.title} | ${program.code} Certification | UZYNTRA Security`;
+      ? `${program.title} Course | ${program.code}`
+      : `${program.title} | ${program.code} Certification`;
 
+  const socialTitle = siteConfig.seo.titleTemplate.replace("%s", () => title);
   const description = `${program.summary} ${program.duration}. ${program.code}.`;
   const url = `${siteConfig.url}${program.href}`;
 
@@ -17,7 +18,7 @@ export function createProgramMetadata(program: ExclusiveProgram): Metadata {
     description,
     alternates: { canonical: url },
     openGraph: {
-      title,
+      title: socialTitle,
       description,
       url,
       images: [
@@ -31,7 +32,7 @@ export function createProgramMetadata(program: ExclusiveProgram): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: socialTitle,
       description,
       images: [{ url: program.image, alt: `${program.title} ${program.code}` }],
     },

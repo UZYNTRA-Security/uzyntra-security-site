@@ -17,7 +17,7 @@ const ServiceCapabilityGrid = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "Blockchain Security & Smart Contract Engineering | UZYNTRA Security",
+  title: "Blockchain Security & Smart Contract Engineering",
   description:
     "Smart contract development, blockchain security reviews, dApp architecture, wallet integration, and Web3 security engineering for production-grade blockchain products.",
   alternates: { canonical: `${siteConfig.url}/services/blockchain-security` },
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       "Smart contract engineering, blockchain security reviews, dApp architecture, and Web3 security-focused development for serious blockchain products.",
     url: `${siteConfig.url}/services/blockchain-security`,
+    images: [siteConfig.ogImage],
   },
 };
 

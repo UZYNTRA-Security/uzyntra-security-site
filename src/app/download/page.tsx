@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description:
       "Download the UZYNTRA API Firewall source and explore the platform repositories.",
     url: `${siteConfig.url}/download`,
+    images: [siteConfig.ogImage],
   },
 };
 

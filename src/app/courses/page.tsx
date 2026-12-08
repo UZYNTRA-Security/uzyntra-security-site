@@ -9,7 +9,7 @@ import { siteConfig } from "@/config/site";
 import { CoursePrice, CurrencySelect } from "@/components/commerce/course-price";
 
 export const metadata: Metadata = {
-  title: "Courses | UZYNTRA Security",
+  title: "Courses",
   description:
     "All UZYNTRA advanced courses and certification pages from the 22-course poster: AI, cyber security, cloud, DevSecOps, development, automation, professional, and master tracks.",
   alternates: { canonical: `${siteConfig.url}/courses` },
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     description:
       "Browse 22 future-ready UZYNTRA course certifications plus professional and master certification paths.",
     url: `${siteConfig.url}/courses`,
+    images: [siteConfig.ogImage],
   },
 };
 

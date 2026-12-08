@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { websiteMetadata } from "@/lib/website-metadata";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
   description: `Terms of Use for ${siteConfig.name} website and services.`,
-  alternates: { canonical: "/terms" },
+  ...websiteMetadata("/terms"),
 };
 
 const sections = [

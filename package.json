@@ -8,6 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "tsx --test tests/*.test.ts",
+    "test:seo": "tsx --test tests/seo.test.ts",
+    "test:seo:rendered": "tsx --test tests/seo-rendered.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

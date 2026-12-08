@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { websiteMetadata } from "@/lib/website-metadata";
 import Link from "next/link";
 import { ArrowRight, Eye, GitBranch, ShieldCheck } from "lucide-react";
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: "Products | UZYNTRA API Firewall Platform",
   description:
     "Explore UZYNTRA API Firewall Platform, the unified Rust API security engine and Next.js operator control console for real-time API protection, mitigation, telemetry, and policy control.",
-  alternates: { canonical: `${siteConfig.url}/products` },
+  ...websiteMetadata("/products"),
 };
 
 export default function ProductsPage() {

@@ -6,7 +6,7 @@ import { PageHero } from "@/components/sections/page-hero";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Security, Engineering & Automation Services | UZYNTRA Security",
+  title: "Security, Engineering & Automation Services",
   description:
     "API security testing, penetration testing, secure backend engineering, blockchain security, and automation systems — delivered by UZYNTRA Security.",
   alternates: { canonical: `${siteConfig.url}/services` },
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "High-intent technical services across offensive security, secure engineering, blockchain, and automation for organizations that can't afford to cut corners.",
     url: `${siteConfig.url}/services`,
+    images: [siteConfig.ogImage],
   },
 };
 

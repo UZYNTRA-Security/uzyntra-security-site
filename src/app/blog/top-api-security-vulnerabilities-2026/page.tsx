@@ -10,7 +10,7 @@ const CANONICAL      = `${siteConfig.url}/blog/${SLUG}`;
 const EXTERNAL_URL   = "https://dev.to/uzyntra/top-api-security-vulnerabilities-in-2026-real-world-breakdown-e9g";
 
 export const metadata: Metadata = {
-  title: "Top API Security Vulnerabilities in 2026 | UZYNTRA Security",
+  title: "Top API Security Vulnerabilities in 2026",
   description:
     "Learn the most critical API security vulnerabilities in 2026 including BOLA, broken authentication, and data exposure. Real-world examples and fixes.",
   keywords: [

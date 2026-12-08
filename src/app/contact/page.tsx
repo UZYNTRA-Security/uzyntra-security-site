@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/forms/contact-form";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Contact | UZYNTRA Security",
+  title: "Contact",
   description:
     "Contact UZYNTRA Security for course enrollment, security audits, penetration testing, or engineering engagements.",
   alternates: { canonical: `${siteConfig.url}/contact` },
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: "Contact UZYNTRA Security",
     description: "Reach the UZYNTRA team for courses, security services, or technical engagements.",
     url: `${siteConfig.url}/contact`,
+    images: [siteConfig.ogImage],
   },
 };
 

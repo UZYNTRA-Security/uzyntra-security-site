@@ -3,14 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Award, GraduationCap, MessageSquare } from "lucide-react";
 
-import { siteConfig } from "@/config/site";
+import { websiteMetadata } from "@/lib/website-metadata";
 import { certificationPrograms } from "@/data/exclusive-course-catalog";
 
 export const metadata: Metadata = {
-  title: "Certifications | UZYNTRA Security",
+  title: "Certifications",
   description:
     "UZYNTRA professional and master certifications for red team, blue team, cloud engineering, AI engineering, full stack, security engineering, and master tracks.",
-  alternates: { canonical: `${siteConfig.url}/certifications` },
+  ...websiteMetadata("/certifications"),
 };
 
 export default function CertificationsPage() {

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { websiteMetadata } from "@/lib/website-metadata";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Responsible Disclosure",
   description: `Security vulnerability reporting policy for ${siteConfig.name}.`,
-  alternates: { canonical: "/responsible-disclosure" },
+  ...websiteMetadata("/responsible-disclosure"),
 };
 
 const sections = [

@@ -17,7 +17,7 @@ const ServiceCapabilityGrid = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "API Security Testing Services | UZYNTRA Security",
+  title: "API Security Testing Services",
   description:
     "Offensive API security testing for SaaS platforms, authentication systems, and cloud-connected APIs. OWASP API Top 10 coverage, token abuse, BOLA, and business-logic testing.",
   alternates: { canonical: `${siteConfig.url}/services/api-security-testing` },
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       "Offensive API security testing for SaaS, authentication systems, and cloud-connected platforms. OWASP API Top 10, BOLA, token abuse, and business-logic abuse scenarios.",
     url: `${siteConfig.url}/services/api-security-testing`,
+    images: [siteConfig.ogImage],
   },
 };
 

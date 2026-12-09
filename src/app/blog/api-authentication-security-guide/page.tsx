@@ -8,7 +8,7 @@ const CANONICAL = `${siteConfig.url}/blog/${SLUG}`;
 const PUBLISHED = "2026-02-12";
 
 export const metadata: Metadata = {
-  title: "API Authentication Security Guide (JWT, OAuth Risks) | UZYNTRA Security",
+  title: "API Authentication Security Guide (JWT, OAuth Risks)",
   description:
     "Learn how to secure API authentication, prevent JWT attacks, fix OAuth vulnerabilities, and protect against token abuse in modern SaaS and API systems.",
   keywords: [

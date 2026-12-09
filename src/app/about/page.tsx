@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { websiteMetadata } from "@/lib/website-metadata";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { publishedPosts } from "@/data/blog";
 
 export const metadata: Metadata = {
+  ...websiteMetadata("/about"),
   title: "About",
   description:
     "Learn about UZYNTRA Security, a platform and services company delivering enterprise cybersecurity, secure software engineering, and blockchain systems.",

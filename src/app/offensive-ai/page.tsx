@@ -38,7 +38,7 @@ import { OffensiveAICourseTabs } from "@/components/offensive-ai/course-tabs";
 import { AddCourse, CoursePrice, CurrencySelect } from "@/components/commerce/course-price";
 
 export const metadata: Metadata = {
-  title: "Offensive AI Certified Web Pentester | UZYNTRA Security",
+  title: "Offensive AI Certified Web Pentester",
   description:
     "UZYNTRA Offensive AI Certified Web Pentester training blends web application penetration testing with GPT agents, automation labs, reporting, and AI red-team workflows.",
   alternates: { canonical: `${siteConfig.url}/offensive-ai` },

@@ -18,7 +18,7 @@ const ServiceCapabilityGrid = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "Automation & AI Workflow Systems | UZYNTRA Security",
+  title: "Automation & AI Workflow Systems",
   description:
     "n8n workflow automation, API orchestration, AI agent pipelines, and self-hosted automation systems engineered for secure, scalable business operations.",
   alternates: { canonical: `${siteConfig.url}/services/automation-ai` },
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     description:
       "n8n automation, API orchestration, AI pipelines, and self-hosted workflow systems for scalable, secure business operations.",
     url: `${siteConfig.url}/services/automation-ai`,
+    images: [siteConfig.ogImage],
   },
 };
 

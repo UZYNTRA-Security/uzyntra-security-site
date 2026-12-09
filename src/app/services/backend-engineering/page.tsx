@@ -17,7 +17,7 @@ const ServiceCapabilityGrid = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "Secure Backend & Cloud Engineering Services | UZYNTRA Security",
+  title: "Secure Backend & Cloud Engineering Services",
   description:
     "Secure backend development using Rust, cloud-native architecture, API design, DevSecOps pipelines, and authentication systems built for production environments.",
   alternates: { canonical: `${siteConfig.url}/services/backend-engineering` },
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       "Rust backend systems, cloud-native architecture, secure API design, and DevSecOps-aligned engineering for production-grade environments.",
     url: `${siteConfig.url}/services/backend-engineering`,
+    images: [siteConfig.ogImage],
   },
 };
 

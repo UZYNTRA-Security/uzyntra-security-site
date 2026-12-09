@@ -17,7 +17,7 @@ const ServiceCapabilityGrid = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "Penetration Testing & Red Teaming Services | UZYNTRA Security",
+  title: "Penetration Testing & Red Teaming Services",
   description:
     "Professional penetration testing and red team services for web applications, infrastructure, cloud, and identity systems. Vulnerability validation, privilege escalation, and adversary simulation.",
   alternates: { canonical: `${siteConfig.url}/services/penetration-testing` },
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     description:
       "Real-world attack simulations across web applications, infrastructure, cloud environments, and identity systems. Structured pentests that expose exploitable weaknesses.",
     url: `${siteConfig.url}/services/penetration-testing`,
+    images: [siteConfig.ogImage],
   },
 };
 

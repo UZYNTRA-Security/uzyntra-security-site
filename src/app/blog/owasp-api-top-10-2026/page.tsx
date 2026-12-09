@@ -8,7 +8,7 @@ const CANONICAL = `${siteConfig.url}/blog/${SLUG}`;
 const PUBLISHED = "2026-02-05";
 
 export const metadata: Metadata = {
-  title: "OWASP API Top 10 Explained (2026 Complete Guide) | UZYNTRA Security",
+  title: "OWASP API Top 10 Explained (2026 Complete Guide)",
   description:
     "Complete breakdown of all 10 OWASP API Security Top 10 vulnerabilities with real examples, attack scenarios, and fixes for modern SaaS and API platforms.",
   keywords: [

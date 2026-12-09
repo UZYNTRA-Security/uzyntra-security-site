@@ -39,41 +39,10 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
   publisher: siteConfig.name,
   category: "technology",
-  alternates: { canonical: siteConfig.url },
-
-  openGraph: {
-    type: "website",
-    locale: siteConfig.locale,
-    url: siteConfig.url,
-    siteName: siteConfig.name,
-    title: siteConfig.seo.defaultTitle,
-    description: siteConfig.seo.defaultDescription,
-    images: [
-      {
-        url: siteConfig.ogImage,          // absolute URL — WhatsApp, LinkedIn, Facebook, Discord
-        secureUrl: siteConfig.ogImage,    // og:image:secure_url — required by some scrapers
-        width: 1200,
-        height: 630,
-        type: "image/webp",              // og:image:type — helps crawlers skip content negotiation
-        alt: `${siteConfig.name} — ${siteConfig.tagline}`,
-      },
-    ],
-  },
-
   twitter: {
-    card: "summary_large_image",          // large image card — required for X/Twitter preview
-    site: "@uzyntra",                     // twitter:site — the account that owns the domain
-    creator: "@uzyntra",                  // twitter:creator — content author
-    title: siteConfig.seo.defaultTitle,
-    description: siteConfig.seo.defaultDescription,
-    images: [
-      {
-        url: siteConfig.ogImage,          // must be absolute for Twitter card validator
-        alt: `${siteConfig.name} — ${siteConfig.tagline}`,
-        width: 1200,
-        height: 630,
-      },
-    ],
+    card: "summary_large_image",
+    site: "@uzyntra",
+    creator: "@uzyntra",
   },
 
   robots: {
